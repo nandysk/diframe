@@ -78,7 +78,10 @@ function Gallery({ showcase, type }: { showcase: Showcase; type: string | null }
           return (
             <section key={project} aria-labelledby={`project-${project}`} className="duration-500 animate-in fade-in-0">
               <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-10 gap-y-2 md:mb-8">
-                <h2 id={`project-${project}`} className="text-[clamp(1.5rem,2.4vw,2rem)] font-medium leading-[1.15] tracking-[-0.025em]">
+                <h2 id={`project-${project}`} className="flex items-center gap-3 text-[clamp(1.5rem,2.4vw,2rem)] font-medium leading-[1.15] tracking-[-0.025em]">
+                  {details?.logo && (
+                    <Image src={details.logo} alt="" width={40} height={40} unoptimized className="size-10 shrink-0 rounded-[10px]" />
+                  )}
                   {details?.name}
                 </h2>
                 <p className="max-w-[52ch] text-muted-foreground">{details?.text}</p>

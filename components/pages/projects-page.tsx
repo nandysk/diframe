@@ -1,4 +1,5 @@
 import { ArrowUpRightIcon } from "@phosphor-icons/react/dist/ssr";
+import Image from "next/image";
 import Link from "next/link";
 import { Closing } from "@/components/home/closing";
 import { ProjectScene } from "@/components/projects/project-scenes";
@@ -57,7 +58,10 @@ export function ProjectsPage({ lang, dict }: { lang: Locale; dict: Dictionary })
                       </Badge>
                     )}
                   </div>
-                  <h2 className="mt-5 text-[clamp(1.75rem,3.2vw,2.75rem)] leading-[1.1] tracking-[-0.03em]">
+                  <h2 className="mt-5 flex items-center gap-4 text-[clamp(1.75rem,3.2vw,2.75rem)] leading-[1.1] tracking-[-0.03em]">
+                    {project.logo && (
+                      <Image src={project.logo} alt="" width={56} height={56} unoptimized className="size-12 shrink-0 rounded-[14px] md:size-14" />
+                    )}
                     {project.name}
                   </h2>
                   <dl className="mt-6 grid gap-4">

@@ -409,25 +409,10 @@
     ]
   },
   "projects": {
-    "title": "Projets sélectionnés",
-    "text": "Des systèmes utilisés au quotidien, présentés par ce qu’ils ont changé.",
+    "title": "Nos logiciels",
+    "text": "Des produits que nous avons conçus, construits et que nous faisons vivre.",
     "link": "Voir tous les projets",
     "items": [
-      {
-        "kind": "visa",
-        "name": "Portail de visa en ligne",
-        "category": "Automatisation des processus",
-        "client": "Entreprise pétrolière et gazière",
-        "text": "Le processus manuel d’une équipe visa, remplacé par un portail unique où tout se gère.",
-        "need": "L’équipe visa gérait son processus à la main.",
-        "built": "Un portail en ligne où tout le processus de visa est géré.",
-        "result": "Le processus manuel a été supprimé, et tout se gère désormais depuis un seul endroit.",
-        "divisions": [
-          1,
-          0
-        ],
-        "url": ""
-      },
       {
         "kind": "erp",
         "name": "Infini ERP",
@@ -441,7 +426,8 @@
         "divisions": [
           0,
           2
-        ]
+        ],
+        "logo": "/brand/products/infini-erp.png"
       },
       {
         "kind": "fleet",
@@ -456,7 +442,8 @@
         "divisions": [
           0,
           1
-        ]
+        ],
+        "logo": "/brand/products/diframe-fleet.svg"
       },
       {
         "kind": "web",
@@ -471,41 +458,14 @@
         "divisions": [
           5,
           0
-        ]
-      },
-      {
-        "kind": "hr",
-        "name": "Logiciel de gestion RH",
-        "category": "Logiciel sur mesure",
-        "client": "",
-        "text": "Un logiciel sur mesure conçu autour des processus RH d’un client.",
-        "need": "",
-        "built": "Un logiciel sur mesure conçu autour des processus RH du client.",
-        "result": "",
-        "divisions": [
-          0
         ],
-        "url": ""
-      },
-      {
-        "kind": "expat",
-        "name": "Système de gestion de l’expatriation",
-        "category": "Expatriation",
-        "client": "",
-        "text": "Un système pour gérer l’expatriation des employés.",
-        "need": "",
-        "built": "Un système pour gérer l’expatriation des employés.",
-        "result": "",
-        "divisions": [
-          0
-        ],
-        "url": ""
+        "logo": "/brand/products/diframe-software.png"
       }
     ],
     "page": {
-      "title": "Des systèmes conçus autour du travail de nos clients.",
-      "text": "Une sélection de projets : pour nos clients, et nos propres logiciels.",
-      "description": "Une sélection de projets Diframe : un portail de visa en ligne, Infini ERP, diframe Fleet, le site diframe.software, un logiciel de gestion RH et un système de gestion de l’expatriation.",
+      "title": "Des logiciels conçus pour le travail de tous les jours.",
+      "text": "Nos propres produits, de l’idée à la mise en ligne, et au-delà.",
+      "description": "Les projets Diframe : Infini ERP, diframe Fleet et le site diframe.software.",
       "need": "Le besoin",
       "built": "Ce que nous avons réalisé",
       "result": "Le résultat",
@@ -522,25 +482,42 @@
         "name": "La Cité des Grands Lacs",
         "text": "Nous avons accompagné ce site par du conseil et des recommandations. Il permet aux visiteurs de découvrir le lodge, de parcourir ses chambres et ses activités, et de réserver leur séjour en ligne.",
         "site": "citedesgrandslacs.com",
-        "tint": "#f19100"
+        "tint": "#f19100",
+        "logo": ""
       },
       "lamba": {
         "name": "Lamba Foundation",
         "text": "Nous avons réalisé le site, qui présente le travail de conservation de la fondation, partage ses actualités et invite aux dons. Nous gérons aussi son hébergement, ses domaines et ses e-mails.",
         "site": "lamba-foundation.com",
-        "tint": "#0b6b35"
+        "tint": "#0b6b35",
+        "logo": ""
       },
       "infinitech": {
         "name": "InfiniErp",
         "text": "Nous avons développé InfiniErp, l’application de gestion d’Infinitech Congo pour la caisse, le stock, les factures et la comptabilité, qui fonctionne même sans internet. Nous avons aussi réalisé le site qui la présente et reçoit les demandes de démo.",
         "site": "erp.infinitechcongo.com",
-        "tint": "#12a150"
+        "tint": "#12a150",
+        "logo": "/brand/products/infini-erp.png"
+      },
+      "fleet": {
+        "name": "diframe Fleet",
+        "text": "Notre application de gestion pour les propriétaires de taxis, les agences de location et les compagnies de bus : versements, pannes, réservations, billets, plan des places et colis, même sans internet. Nous avons aussi réalisé son site.",
+        "site": "fleet.diframe.software",
+        "tint": "#facc15",
+        "logo": "/brand/products/diframe-fleet.svg"
+      },
+      "software": {
+        "name": "diframe.software",
+        "text": "Le site qui réunit nos logiciels, avec sa propre identité visuelle : thème clair et sombre, illustration animée, prix et démo pour chaque logiciel, en français et en anglais.",
+        "site": "diframe.software",
+        "tint": "#3d6bff",
+        "logo": "/brand/products/diframe-software.png"
       }
     },
     "items": [
       {
         "image": "/showcase/cite-des-grands-lacs-homepage.webp",
-        "alt": "Page d’accueil de La Cité des Grands Lacs, avec une vidéo aérienne d’un bateau sur le lac, le titre « Là où le Congo se révèle autrement » et une barre de réservation pour les dates et les voyageurs.",
+        "alt": "Page d’accueil de La Cité des Grands Lacs, avec une vidéo aérienne d’un bateau sur le lac, le titre « Là où le Congo se révèle autrement » et une barre de réservation pour les dates et les voyageurs.",
         "placeholder": "Accueil de La Cité des Grands Lacs",
         "type": "interfaces",
         "caption": "Site de La Cité des Grands Lacs : page d’accueil",
@@ -564,7 +541,7 @@
       },
       {
         "image": "/showcase/cite-des-grands-lacs-story.webp",
-        "alt": "Section histoire avec une photo aérienne du lodge au bord du lac, et le texte « Une destination née entre lacs, savanes et forêts ».",
+        "alt": "Section histoire avec une photo aérienne du lodge au bord du lac, et le texte « Une destination née entre lacs, savanes et forêts ».",
         "placeholder": "Notre histoire",
         "type": "interfaces",
         "caption": "Site de La Cité des Grands Lacs : l’histoire de la destination",
@@ -572,7 +549,7 @@
       },
       {
         "image": "/showcase/cite-des-grands-lacs-experiences.webp",
-        "alt": "Section « Le lac ne se visite pas d’une seule façon », avec de grandes cartes photo pour séjourner à Yanga, les activités nautiques et la faune.",
+        "alt": "Section « Le lac ne se visite pas d’une seule façon », avec de grandes cartes photo pour séjourner à Yanga, les activités nautiques et la faune.",
         "placeholder": "Expériences",
         "type": "interfaces",
         "caption": "Site de La Cité des Grands Lacs : les façons de découvrir le lac",
@@ -580,7 +557,7 @@
       },
       {
         "image": "/showcase/lamba-foundation-home.webp",
-        "alt": "Page d’accueil de Lamba Foundation, avec le titre « Préserver ce qui nous fait vivre », un court texte sur la biodiversité et la photo d’un mandrill dans un cadre en arche.",
+        "alt": "Page d’accueil de Lamba Foundation, avec le titre « Préserver ce qui nous fait vivre », un court texte sur la biodiversité et la photo d’un mandrill dans un cadre en arche.",
         "placeholder": "Accueil de Lamba Foundation",
         "type": "interfaces",
         "caption": "Site de Lamba Foundation : page d’accueil",
@@ -588,7 +565,7 @@
       },
       {
         "image": "/showcase/infinierp-homepage.webp",
-        "alt": "Page d’accueil d’InfiniErp, avec le titre « Toute votre entreprise, une seule application », des boutons pour demander une démo et un aperçu du tableau de bord des ventes.",
+        "alt": "Page d’accueil d’InfiniErp, avec le titre « Toute votre entreprise, une seule application », des boutons pour demander une démo et un aperçu du tableau de bord des ventes.",
         "placeholder": "Accueil d’InfiniErp",
         "type": "interfaces",
         "caption": "InfiniErp : page d’accueil",
@@ -596,7 +573,7 @@
       },
       {
         "image": "/showcase/infinierp-features.webp",
-        "alt": "Section des fonctionnalités « Simple, complet et adapté à votre métier », avec six cartes : données sur votre ordinateur, une seule application, 21 packs métiers prêts, votre image, paiement en espèces et Mobile Money, et utilisation sans internet.",
+        "alt": "Section des fonctionnalités « Simple, complet et adapté à votre métier », avec six cartes : données sur votre ordinateur, une seule application, 21 packs métiers prêts, votre image, paiement en espèces et Mobile Money, et utilisation sans internet.",
         "placeholder": "Fonctionnalités",
         "type": "interfaces",
         "caption": "InfiniErp : fonctionnalités",
@@ -612,7 +589,7 @@
       },
       {
         "image": "/showcase/infinierp-in-action.webp",
-        "alt": "Section « Voyez comment se passe une journée », avec trois étapes à gauche et l’écran de caisse du logiciel à droite.",
+        "alt": "Section « Voyez comment se passe une journée », avec trois étapes à gauche et l’écran de caisse du logiciel à droite.",
         "placeholder": "En action",
         "type": "interfaces",
         "caption": "InfiniErp : une journée dans le logiciel",
@@ -620,11 +597,83 @@
       },
       {
         "image": "/showcase/infinierp-modules.webp",
-        "alt": "Section « 48 modules qui vont ensemble », avec les icônes des modules disposées en deux cercles autour du logo InfiniErp.",
+        "alt": "Section « 48 modules qui vont ensemble », avec les icônes des modules disposées en deux cercles autour du logo InfiniErp.",
         "placeholder": "Modules",
         "type": "interfaces",
         "caption": "InfiniErp : les 48 modules",
         "project": "infinitech"
+      },
+      {
+        "image": "/showcase/diframe-fleet-home.webp",
+        "alt": "Page d’accueil de diframe Fleet, avec le titre « Chaque jour, un peu d’argent vous échappe. diframe Fleet le récupère. » et les boutons pour voir la démo ou créer un compte.",
+        "placeholder": "Accueil de diframe Fleet",
+        "type": "interfaces",
+        "caption": "diframe Fleet : page d’accueil",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-app-taxi.webp",
+        "alt": "Tableau de bord de l’application pour une entreprise de taxis : bénéfice du mois, impayés des chauffeurs, flotte, graphique des encaissements et liste des choses à traiter.",
+        "placeholder": "Tableau de bord taxis",
+        "type": "interfaces",
+        "caption": "diframe Fleet : tableau de bord d’une entreprise de taxis",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-app-bus.webp",
+        "alt": "Tableau de bord d’une compagnie de bus : ventes du jour, billets, colis, taux de remplissage et liste des départs du jour avec leur état d’embarquement.",
+        "placeholder": "Tableau de bord bus",
+        "type": "interfaces",
+        "caption": "diframe Fleet : tableau de bord d’une compagnie de bus",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-bus.webp",
+        "alt": "Section du site pour les compagnies de bus, avec la liste des fonctions et deux téléphones montrant le tableau de bord et le plan des places.",
+        "placeholder": "Compagnies de bus",
+        "type": "interfaces",
+        "caption": "diframe Fleet : la page des compagnies de bus",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-pricing.webp",
+        "alt": "Section des tarifs avec trois formules, Starter, Pro et Premium, de 5 000 à 35 000 XAF par mois.",
+        "placeholder": "Tarifs",
+        "type": "interfaces",
+        "caption": "diframe Fleet : les tarifs",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-software-home.webp",
+        "alt": "Page d’accueil de diframe.software en thème sombre, avec le titre « Sachez où part chaque franc. Même sans réseau. » et une illustration animée en bleu.",
+        "placeholder": "Accueil de diframe.software",
+        "type": "interfaces",
+        "caption": "diframe.software : page d’accueil",
+        "project": "software"
+      },
+      {
+        "image": "/showcase/diframe-software-products.webp",
+        "alt": "Présentation d’Infini ERP sur diframe.software : titre, points clés, chiffres, tarif et capture du logiciel dans un ordinateur.",
+        "placeholder": "Les logiciels",
+        "type": "interfaces",
+        "caption": "diframe.software : la présentation des logiciels",
+        "project": "software"
+      },
+      {
+        "image": "/showcase/diframe-software-platform.webp",
+        "alt": "Section « Un compte. Toute votre entreprise. », avec quatre avantages et un schéma reliant le compte diframe aux logiciels.",
+        "placeholder": "Plateforme",
+        "type": "interfaces",
+        "caption": "diframe.software : un compte pour tous les logiciels",
+        "project": "software"
+      },
+      {
+        "image": "/showcase/diframe-software-why.webp",
+        "alt": "Section « Fait pour les coupures, le Mobile Money et WhatsApp », avec des cartes sur le paiement, le hors ligne et l’assistance.",
+        "placeholder": "Pourquoi diframe",
+        "type": "interfaces",
+        "caption": "diframe.software : pourquoi diframe",
+        "project": "software"
       }
     ],
     "page": {
@@ -777,7 +826,7 @@
       "sentTitle": "Nous avons bien reçu votre demande.",
       "sentText": "Nous répondrons à {email} sous 1 jour ouvré.",
       "sentLink": "Voir nos projets",
-      "tooFast": "Le formulaire a été envoyé trop vite pour notre contrôle anti-spam. Sélectionnez à nouveau « Demander une consultation ».",
+      "tooFast": "Le formulaire a été envoyé trop vite pour notre contrôle anti-spam. Sélectionnez à nouveau « Demander une consultation ».",
       "rateLimited": "Trop de demandes proviennent de cette connexion. Votre texte est conservé : attendez 10 minutes, puis renvoyez-le.",
       "notVerified": "Nous n’avons pas pu confirmer que cette demande vient d’une personne. Votre texte est conservé : terminez la vérification ci-dessus, puis renvoyez-le.",
       "failed": "Votre demande n’a pas été envoyée. Votre texte est conservé : réessayez dans quelques minutes ou écrivez-nous à {email}.",

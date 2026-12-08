@@ -409,25 +409,10 @@
     ]
   },
   "projects": {
-    "title": "Selected projects",
-    "text": "Systems in daily use, told by what they changed.",
+    "title": "Our products",
+    "text": "Products we designed, built and keep running.",
     "link": "View all projects",
     "items": [
-      {
-        "kind": "visa",
-        "name": "Online visa portal",
-        "category": "Process automation",
-        "client": "Oil and gas company",
-        "text": "A visa team’s manual process, replaced by one portal where everything is managed.",
-        "need": "The visa team ran its process by hand.",
-        "built": "An online portal where the whole visa process is managed.",
-        "result": "The manual process was removed, and everything is now managed from one place.",
-        "divisions": [
-          1,
-          0
-        ],
-        "url": ""
-      },
       {
         "kind": "erp",
         "name": "Infini ERP",
@@ -441,7 +426,8 @@
         "divisions": [
           0,
           2
-        ]
+        ],
+        "logo": "/brand/products/infini-erp.png"
       },
       {
         "kind": "fleet",
@@ -456,7 +442,8 @@
         "divisions": [
           0,
           1
-        ]
+        ],
+        "logo": "/brand/products/diframe-fleet.svg"
       },
       {
         "kind": "web",
@@ -471,41 +458,14 @@
         "divisions": [
           5,
           0
-        ]
-      },
-      {
-        "kind": "hr",
-        "name": "HR management software",
-        "category": "Custom software",
-        "client": "",
-        "text": "Custom software built around one client’s HR processes.",
-        "need": "",
-        "built": "Custom software built around the client’s HR processes.",
-        "result": "",
-        "divisions": [
-          0
         ],
-        "url": ""
-      },
-      {
-        "kind": "expat",
-        "name": "Expatriation management system",
-        "category": "Expatriation",
-        "client": "",
-        "text": "A system for managing employee expatriation.",
-        "need": "",
-        "built": "A system for managing employee expatriation.",
-        "result": "",
-        "divisions": [
-          0
-        ],
-        "url": ""
+        "logo": "/brand/products/diframe-software.png"
       }
     ],
     "page": {
-      "title": "Systems built around how our clients work.",
-      "text": "A selection of projects: for our clients, and our own products.",
-      "description": "A selection of Diframe projects: an online visa portal, Infini ERP, diframe Fleet, the diframe.software site, an HR management system and an expatriation management system.",
+      "title": "Software built for everyday work.",
+      "text": "Our own products, from the first idea to launch, and beyond.",
+      "description": "Diframe projects: Infini ERP, diframe Fleet and the diframe.software site.",
       "need": "The need",
       "built": "What we built",
       "result": "The result",
@@ -522,19 +482,36 @@
         "name": "La Cité des Grands Lacs",
         "text": "We advised on this website and made recommendations. It lets visitors discover the lodge, browse its rooms and activities, and book their stay online.",
         "site": "citedesgrandslacs.com",
-        "tint": "#f19100"
+        "tint": "#f19100",
+        "logo": ""
       },
       "lamba": {
         "name": "Lamba Foundation",
         "text": "We built the website, which presents the foundation’s conservation work, shares its news and invites donations. We also manage its hosting, domains and email.",
         "site": "lamba-foundation.com",
-        "tint": "#0b6b35"
+        "tint": "#0b6b35",
+        "logo": ""
       },
       "infinitech": {
         "name": "InfiniErp",
         "text": "We built InfiniErp, Infinitech Congo’s management app for point of sale, stock, invoices and accounting, which works even offline. We also built the website that presents it and takes demo requests.",
         "site": "erp.infinitechcongo.com",
-        "tint": "#12a150"
+        "tint": "#12a150",
+        "logo": "/brand/products/infini-erp.png"
+      },
+      "fleet": {
+        "name": "diframe Fleet",
+        "text": "Our management app for taxi owners, car rental agencies and bus companies: driver payments, breakdowns, bookings, tickets, seat maps and parcels, even offline. We also built its website.",
+        "site": "fleet.diframe.software",
+        "tint": "#facc15",
+        "logo": "/brand/products/diframe-fleet.svg"
+      },
+      "software": {
+        "name": "diframe.software",
+        "text": "The site that brings our products together, with its own visual identity: light and dark themes, an animated illustration, prices and a demo for each product, in French and English.",
+        "site": "diframe.software",
+        "tint": "#3d6bff",
+        "logo": "/brand/products/diframe-software.png"
       }
     },
     "items": [
@@ -625,6 +602,78 @@
         "type": "interfaces",
         "caption": "InfiniErp: the 48 modules",
         "project": "infinitech"
+      },
+      {
+        "image": "/showcase/diframe-fleet-home.webp",
+        "alt": "diframe Fleet home page, with the headline “Every day, a little money slips away. diframe Fleet gets it back.” and buttons to see the demo or create an account.",
+        "placeholder": "diframe Fleet home",
+        "type": "interfaces",
+        "caption": "diframe Fleet: home page",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-app-taxi.webp",
+        "alt": "The app’s dashboard for a taxi company: monthly profit, unpaid driver amounts, fleet, a chart of money in and out, and a to-do list.",
+        "placeholder": "Taxi dashboard",
+        "type": "interfaces",
+        "caption": "diframe Fleet: a taxi company’s dashboard",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-app-bus.webp",
+        "alt": "A bus company’s dashboard: today’s sales, tickets, parcels, seat occupancy and today’s departures with their boarding status.",
+        "placeholder": "Bus dashboard",
+        "type": "interfaces",
+        "caption": "diframe Fleet: a bus company’s dashboard",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-bus.webp",
+        "alt": "The website section for bus companies, with the feature list and two phones showing the dashboard and the seat map.",
+        "placeholder": "Bus companies",
+        "type": "interfaces",
+        "caption": "diframe Fleet: the bus companies page",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-fleet-pricing.webp",
+        "alt": "The pricing section with three plans, Starter, Pro and Premium, from 5,000 to 35,000 XAF a month.",
+        "placeholder": "Pricing",
+        "type": "interfaces",
+        "caption": "diframe Fleet: pricing",
+        "project": "fleet"
+      },
+      {
+        "image": "/showcase/diframe-software-home.webp",
+        "alt": "diframe.software home page in dark mode, with the headline “Know where every franc goes. Even offline.” and an animated blue illustration.",
+        "placeholder": "diframe.software home",
+        "type": "interfaces",
+        "caption": "diframe.software: home page",
+        "project": "software"
+      },
+      {
+        "image": "/showcase/diframe-software-products.webp",
+        "alt": "Infini ERP presented on diframe.software: headline, key points, figures, price and a screenshot of the software on a laptop.",
+        "placeholder": "The products",
+        "type": "interfaces",
+        "caption": "diframe.software: the products",
+        "project": "software"
+      },
+      {
+        "image": "/showcase/diframe-software-platform.webp",
+        "alt": "The “One account. Your whole business.” section, with four benefits and a diagram linking the diframe account to the products.",
+        "placeholder": "Platform",
+        "type": "interfaces",
+        "caption": "diframe.software: one account for every product",
+        "project": "software"
+      },
+      {
+        "image": "/showcase/diframe-software-why.webp",
+        "alt": "The “Built for power cuts, Mobile Money and WhatsApp” section, with cards about payment, offline use and support.",
+        "placeholder": "Why diframe",
+        "type": "interfaces",
+        "caption": "diframe.software: why diframe",
+        "project": "software"
       }
     ],
     "page": {
