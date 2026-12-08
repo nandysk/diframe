@@ -20,16 +20,16 @@ type Vec = [number, number, number];
 type Frame = { x: number; y: number; r: number };
 
 const COLORS: ReadonlyArray<RGB> = [
-  [25, 193, 239],
-  [43, 146, 242],
-  [110, 123, 255],
-  [154, 64, 248],
-  [192, 75, 247],
-  [249, 91, 246],
+  [61, 107, 255],
+  [79, 157, 255],
+  [47, 92, 240],
+  [111, 140, 255],
+  [37, 72, 214],
+  [138, 168, 255],
 ];
-const HEX = ["#19C1EF", "#2B92F2", "#6E7BFF", "#9A40F8", "#C04BF7", "#F95BF6"];
+const HEX = ["#3D6BFF", "#4F9DFF", "#2F5CF0", "#6F8CFF", "#2548D6", "#8AA8FF"];
 const WHITE: RGB = [255, 255, 255];
-const RESTING_GLOW: RGB = [120, 110, 255];
+const RESTING_GLOW: RGB = [61, 107, 255];
 const ISLAND_GRAY = "#8b8e98";
 const BOOT_STEP = 0.42;
 // How large a division page's own island is, relative to the globe frame.

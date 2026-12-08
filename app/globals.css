@@ -36,8 +36,8 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
 
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: var(--font-jetbrains), ui-monospace, "SF Mono", Menlo, monospace;
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
   --ease-signal: cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -48,34 +48,35 @@
   --muted: rgba(10, 11, 13, 0.05);
   --muted-foreground: #54565e;
   --line: rgba(10, 11, 13, 0.14);
-  --link: #6030f9;
+  --link: #2f5cf0;
   --btn-bg: #08090b;
   --btn-fg: #ffffff;
   --glass: rgba(255, 255, 255, 0.46);
   --glass-solid: #ffffff;
   --glass-line: rgba(10, 11, 13, 0.1);
   --glass-hi: rgba(255, 255, 255, 0.95);
-  --glass-shadow: 0 12px 36px -8px rgba(24, 18, 70, 0.16);
+  --glass-shadow: 0 12px 36px -8px rgba(18, 28, 70, 0.16);
   --liquid-a: rgba(255, 255, 255, 0.66);
   --liquid-b: rgba(255, 255, 255, 0.34);
   --liquid-rim-a: rgba(255, 255, 255, 1);
   --liquid-rim-b: rgba(10, 11, 13, 0.1);
   --liquid-sheen: rgba(255, 255, 255, 0.7);
   --liquid-muted: #4a4c54;
-  --liquid-shadow: 0 28px 64px -24px rgba(36, 24, 110, 0.3);
+  --liquid-shadow: 0 28px 64px -24px rgba(24, 40, 110, 0.3);
   --cloud: 42%;
   --hatch: rgba(10, 11, 13, 0.05);
   --logo-on-dark: none;
   --logo-on-light: block;
-  --signal: linear-gradient(100deg, #03f7eb, #2b92f2 30%, #6030f9 58%, #c04bf7 80%, #f95bf6);
+  --signal: #3d6bff;
 
-  /* One color per division, in order. Decorative only, never used for text. */
-  --d1: #19c1ef;
-  --d2: #2b92f2;
-  --d3: #6e7bff;
-  --d4: #9a40f8;
-  --d5: #c04bf7;
-  --d6: #f95bf6;
+  /* One shade of the signal blue per division, in order. Decorative only (the light
+     behind the glass), never used for text. */
+  --d1: #3d6bff;
+  --d2: #4f9dff;
+  --d3: #2f5cf0;
+  --d4: #6f8cff;
+  --d5: #2548d6;
+  --d6: #8aa8ff;
 
   --destructive: #d92d3a;
   --danger: #b4202c;
@@ -99,7 +100,7 @@
     --muted: rgba(255, 255, 255, 0.07);
     --muted-foreground: #a3a5ad;
     --line: rgba(255, 255, 255, 0.14);
-    --link: #19c1ef;
+    --link: #7c9bff;
     --btn-bg: #ffffff;
     --btn-fg: #08090b;
     --glass: rgba(24, 25, 32, 0.5);
@@ -135,7 +136,7 @@
   --muted: rgba(255, 255, 255, 0.07);
   --muted-foreground: #a3a5ad;
   --line: rgba(255, 255, 255, 0.14);
-  --link: #19c1ef;
+  --link: #7c9bff;
   --btn-bg: #ffffff;
   --btn-fg: #08090b;
   --glass: rgba(24, 25, 32, 0.5);
