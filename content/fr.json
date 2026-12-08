@@ -108,10 +108,10 @@
     "overview": {
       "title": "Six divisions, une seule équipe.",
       "text": "Logiciels, IA, données, infrastructure, sécurité et design réunis au même endroit, pour que les systèmes dont vous dépendez soient pensés comme un tout.",
-      "description": "Les six divisions de Diframe : ingénierie logicielle, IA et automatisation, données, infrastructure informatique et cloud, cybersécurité, design numérique et gestion documentaire.",
+      "description": "Les six divisions de Diframe : ingénierie logicielle, IA et automatisation, données, infrastructure informatique et cloud, cybersécurité, design numérique et gestion documentaire.",
       "primary": "Voir les six divisions",
       "listTitle": "Ce que fait chaque division",
-      "closingTitle": "Vous ne savez pas par où commencer ?",
+      "closingTitle": "Vous ne savez pas par où commencer ?",
       "closingText": "Dites-nous ce que vous cherchez à résoudre, et nous vous orienterons vers la bonne équipe."
     },
     "labels": {
@@ -425,6 +425,52 @@
         "divisions": [
           1,
           0
+        ],
+        "url": ""
+      },
+      {
+        "kind": "erp",
+        "name": "Infini ERP",
+        "category": "Logiciel de gestion",
+        "client": "Infinitech Congo",
+        "text": "L’application de gestion d’Infinitech Congo : caisse, stock, factures et comptabilité, même sans internet.",
+        "need": "Les commerces suivaient ventes, stock et factures dans des outils séparés, souvent sur papier, et perdaient le fil à chaque coupure de connexion.",
+        "built": "Un logiciel de gestion de bureau avec 48 modules et 21 packs métiers : caisse, stock, achats, devis, factures et comptabilité, qui fonctionne entièrement hors ligne.",
+        "result": "Ventes, stock et comptes réunis dans un seul outil, utilisable même sans internet, avec un site qui le présente et reçoit les demandes de démo.",
+        "url": "https://diframe.software/fr#infini",
+        "divisions": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fleet",
+        "name": "diframe Fleet",
+        "category": "Application SaaS",
+        "client": "Produit diframe",
+        "text": "L’application des propriétaires de taxis, des agences de location et des compagnies de bus.",
+        "need": "Versements, pannes et réservations se suivaient dans des cahiers et sur WhatsApp, sans vue d’ensemble ni trace fiable.",
+        "built": "Une application web et mobile qui fonctionne hors ligne : versements des chauffeurs, pannes et échéances, réservations et contrats, billets, plan des places et colis, avec une application pour les chauffeurs et les mécaniciens.",
+        "result": "Chaque véhicule, chaque versement et chaque départ suivis au même endroit, avec un abonnement payé par Mobile Money.",
+        "url": "https://fleet.diframe.software",
+        "divisions": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "web",
+        "name": "diframe.software",
+        "category": "Site web et identité",
+        "client": "Produit diframe",
+        "text": "Le site qui réunit les logiciels diframe, avec sa propre identité visuelle.",
+        "need": "Les logiciels diframe avaient besoin d’une vitrine commune, claire pour des chefs d’entreprise pressés.",
+        "built": "Un site bilingue avec thème clair et sombre, une illustration animée, une identité dédiée, les prix et une démo pour chaque logiciel.",
+        "result": "Un seul endroit pour découvrir Infini ERP, diframe Fleet et Immo, et lancer une démo en un clic.",
+        "url": "https://diframe.software",
+        "divisions": [
+          5,
+          0
         ]
       },
       {
@@ -438,7 +484,8 @@
         "result": "",
         "divisions": [
           0
-        ]
+        ],
+        "url": ""
       },
       {
         "kind": "expat",
@@ -451,17 +498,19 @@
         "result": "",
         "divisions": [
           0
-        ]
+        ],
+        "url": ""
       }
     ],
     "page": {
       "title": "Des systèmes conçus autour du travail de nos clients.",
-      "text": "Une sélection de projets, chacun réalisé pour un client différent.",
-      "description": "Une sélection de projets Diframe : un portail de visa en ligne, un logiciel de gestion RH et un système de gestion de l’expatriation.",
+      "text": "Une sélection de projets : pour nos clients, et nos propres logiciels.",
+      "description": "Une sélection de projets Diframe : un portail de visa en ligne, Infini ERP, diframe Fleet, le site diframe.software, un logiciel de gestion RH et un système de gestion de l’expatriation.",
       "need": "Le besoin",
       "built": "Ce que nous avons réalisé",
       "result": "Le résultat",
-      "related": "Division associée"
+      "related": "Division associée",
+      "visit": "Voir en ligne"
     }
   },
   "showcase": {
@@ -494,7 +543,7 @@
         "alt": "Page d’accueil de La Cité des Grands Lacs, avec une vidéo aérienne d’un bateau sur le lac, le titre « Là où le Congo se révèle autrement » et une barre de réservation pour les dates et les voyageurs.",
         "placeholder": "Accueil de La Cité des Grands Lacs",
         "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : page d’accueil",
+        "caption": "Site de La Cité des Grands Lacs : page d’accueil",
         "project": "cite"
       },
       {
@@ -502,7 +551,7 @@
         "alt": "Section des activités avec des cartes pour le jet-ski, le tour en bateau et le safari, chacune avec une photo et une courte description.",
         "placeholder": "Activités",
         "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : activités à réserver à l’avance",
+        "caption": "Site de La Cité des Grands Lacs : activités à réserver à l’avance",
         "project": "cite"
       },
       {
@@ -510,7 +559,7 @@
         "alt": "Section des hébergements sur fond orange, avec la chambre Standard présentée en carte photo et un bouton pour la découvrir.",
         "placeholder": "Hébergements",
         "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : chambres et bungalows",
+        "caption": "Site de La Cité des Grands Lacs : chambres et bungalows",
         "project": "cite"
       },
       {
@@ -518,7 +567,7 @@
         "alt": "Section histoire avec une photo aérienne du lodge au bord du lac, et le texte « Une destination née entre lacs, savanes et forêts ».",
         "placeholder": "Notre histoire",
         "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : l’histoire de la destination",
+        "caption": "Site de La Cité des Grands Lacs : l’histoire de la destination",
         "project": "cite"
       },
       {
@@ -526,7 +575,7 @@
         "alt": "Section « Le lac ne se visite pas d’une seule façon », avec de grandes cartes photo pour séjourner à Yanga, les activités nautiques et la faune.",
         "placeholder": "Expériences",
         "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : les façons de découvrir le lac",
+        "caption": "Site de La Cité des Grands Lacs : les façons de découvrir le lac",
         "project": "cite"
       },
       {
@@ -534,7 +583,7 @@
         "alt": "Page d’accueil de Lamba Foundation, avec le titre « Préserver ce qui nous fait vivre », un court texte sur la biodiversité et la photo d’un mandrill dans un cadre en arche.",
         "placeholder": "Accueil de Lamba Foundation",
         "type": "interfaces",
-        "caption": "Site de Lamba Foundation : page d’accueil",
+        "caption": "Site de Lamba Foundation : page d’accueil",
         "project": "lamba"
       },
       {
@@ -542,15 +591,15 @@
         "alt": "Page d’accueil d’InfiniErp, avec le titre « Toute votre entreprise, une seule application », des boutons pour demander une démo et un aperçu du tableau de bord des ventes.",
         "placeholder": "Accueil d’InfiniErp",
         "type": "interfaces",
-        "caption": "InfiniErp : page d’accueil",
+        "caption": "InfiniErp : page d’accueil",
         "project": "infinitech"
       },
       {
         "image": "/showcase/infinierp-features.webp",
-        "alt": "Section des fonctionnalités « Simple, complet et adapté à votre métier », avec six cartes : données sur votre ordinateur, une seule application, 21 packs métiers prêts, votre image, paiement en espèces et Mobile Money, et utilisation sans internet.",
+        "alt": "Section des fonctionnalités « Simple, complet et adapté à votre métier », avec six cartes : données sur votre ordinateur, une seule application, 21 packs métiers prêts, votre image, paiement en espèces et Mobile Money, et utilisation sans internet.",
         "placeholder": "Fonctionnalités",
         "type": "interfaces",
-        "caption": "InfiniErp : fonctionnalités",
+        "caption": "InfiniErp : fonctionnalités",
         "project": "infinitech"
       },
       {
@@ -558,7 +607,7 @@
         "alt": "Section des solutions avec de grandes cartes pour les modules Facturation et Comptabilité, un ticket imprimé et un téléphone affichant un paiement Mobile Money.",
         "placeholder": "Solutions",
         "type": "interfaces",
-        "caption": "InfiniErp : modules de facturation et de comptabilité",
+        "caption": "InfiniErp : modules de facturation et de comptabilité",
         "project": "infinitech"
       },
       {
@@ -566,7 +615,7 @@
         "alt": "Section « Voyez comment se passe une journée », avec trois étapes à gauche et l’écran de caisse du logiciel à droite.",
         "placeholder": "En action",
         "type": "interfaces",
-        "caption": "InfiniErp : une journée dans le logiciel",
+        "caption": "InfiniErp : une journée dans le logiciel",
         "project": "infinitech"
       },
       {
@@ -574,7 +623,7 @@
         "alt": "Section « 48 modules qui vont ensemble », avec les icônes des modules disposées en deux cercles autour du logo InfiniErp.",
         "placeholder": "Modules",
         "type": "interfaces",
-        "caption": "InfiniErp : les 48 modules",
+        "caption": "InfiniErp : les 48 modules",
         "project": "infinitech"
       }
     ],
@@ -621,11 +670,11 @@
     "items": [
       {
         "name": "Une seule équipe responsable",
-        "text": "Logiciel, données, infrastructure et sécurité sont réunis dans une même équipe : rien ne se perd entre deux prestataires, et vous savez toujours qui est responsable."
+        "text": "Logiciel, données, infrastructure et sécurité sont réunis dans une même équipe : rien ne se perd entre deux prestataires, et vous savez toujours qui est responsable."
       },
       {
         "name": "Vos systèmes existants d’abord",
-        "text": "Nous nous appuyons sur ce qui fonctionne déjà et ne remplaçons que ce qui vous freine : vos équipes gardent leurs habitudes, et vos investissements gardent leur valeur."
+        "text": "Nous nous appuyons sur ce qui fonctionne déjà et ne remplaçons que ce qui vous freine : vos équipes gardent leurs habitudes, et vos investissements gardent leur valeur."
       },
       {
         "name": "Des plans clairs, sans jargon",
@@ -655,7 +704,7 @@
       },
       {
         "name": "Un seul interlocuteur du début à la fin",
-        "text": "La même personne suit votre projet : vous n’avez jamais à l’expliquer deux fois."
+        "text": "La même personne suit votre projet : vous n’avez jamais à l’expliquer deux fois."
       },
       {
         "name": "Des progrès visibles",
@@ -676,7 +725,7 @@
       },
       {
         "name": "Proposer",
-        "text": "Un plan clair : périmètre, calendrier et budget."
+        "text": "Un plan clair : périmètre, calendrier et budget."
       },
       {
         "name": "Réaliser",
@@ -689,7 +738,7 @@
     ]
   },
   "closing": {
-    "title": "Un projet en tête ?",
+    "title": "Un projet en tête ?",
     "text": "Parlez-nous de votre besoin.",
     "action": "Demander une consultation",
     "reply": "Nous répondons sous 1 jour ouvré."
@@ -712,14 +761,14 @@
     "title": "Demander une consultation",
     "text": "Dites-nous ce que vous cherchez à résoudre. Nous lisons votre demande et vous répondons avec une prochaine étape claire.",
     "email": "contact@diframe.studio",
-    "description": "Demandez une consultation à Diframe. Parlez-nous de votre besoin : nous répondons sous 1 jour ouvré.",
+    "description": "Demandez une consultation à Diframe. Parlez-nous de votre besoin : nous répondons sous 1 jour ouvré.",
     "form": {
       "name": "Votre nom",
       "email": "E-mail professionnel",
       "organization": "Organisation (facultatif)",
-      "topic": "Quel est le sujet ?",
+      "topic": "Quel est le sujet ?",
       "unsure": "Je ne sais pas encore",
-      "message": "De quoi avez-vous besoin ?",
+      "message": "De quoi avez-vous besoin ?",
       "messageHint": "Ce que vous cherchez à résoudre, et votre échéance s’il y en a une. Quelques lignes suffisent.",
       "honeypot": "Laissez ce champ vide",
       "notice": "Nous utilisons ces informations uniquement pour vous répondre.",
@@ -729,9 +778,9 @@
       "sentText": "Nous répondrons à {email} sous 1 jour ouvré.",
       "sentLink": "Voir nos projets",
       "tooFast": "Le formulaire a été envoyé trop vite pour notre contrôle anti-spam. Sélectionnez à nouveau « Demander une consultation ».",
-      "rateLimited": "Trop de demandes proviennent de cette connexion. Votre texte est conservé : attendez 10 minutes, puis renvoyez-le.",
-      "notVerified": "Nous n’avons pas pu confirmer que cette demande vient d’une personne. Votre texte est conservé : terminez la vérification ci-dessus, puis renvoyez-le.",
-      "failed": "Votre demande n’a pas été envoyée. Votre texte est conservé : réessayez dans quelques minutes ou écrivez-nous à {email}.",
+      "rateLimited": "Trop de demandes proviennent de cette connexion. Votre texte est conservé : attendez 10 minutes, puis renvoyez-le.",
+      "notVerified": "Nous n’avons pas pu confirmer que cette demande vient d’une personne. Votre texte est conservé : terminez la vérification ci-dessus, puis renvoyez-le.",
+      "failed": "Votre demande n’a pas été envoyée. Votre texte est conservé : réessayez dans quelques minutes ou écrivez-nous à {email}.",
       "errors": {
         "name": {
           "required": "Saisissez votre nom.",
@@ -757,7 +806,7 @@
     "title": "Politique de confidentialité",
     "text": "Ce que ce site collecte, pourquoi, et les choix dont vous disposez.",
     "description": "Comment le site de Diframe traite les informations envoyées par le formulaire de contact.",
-    "updated": "Dernière mise à jour : 17 novembre 2026",
+    "updated": "Dernière mise à jour : 17 novembre 2026",
     "sections": [
       {
         "title": "Ce que vous nous envoyez",

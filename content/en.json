@@ -425,6 +425,52 @@
         "divisions": [
           1,
           0
+        ],
+        "url": ""
+      },
+      {
+        "kind": "erp",
+        "name": "Infini ERP",
+        "category": "Management software",
+        "client": "Infinitech Congo",
+        "text": "Infinitech Congo’s management application: till, stock, invoices and accounting, even offline.",
+        "need": "Shops tracked sales, stock and invoices in separate tools, often on paper, and lost track every time the connection dropped.",
+        "built": "Desktop management software with 48 modules and 21 industry packs: till, stock, purchasing, quotes, invoices and accounting, working fully offline.",
+        "result": "Sales, stock and books in a single tool that works without internet, with a website that presents it and collects demo requests.",
+        "url": "https://diframe.software/en#infini",
+        "divisions": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fleet",
+        "name": "diframe Fleet",
+        "category": "SaaS application",
+        "client": "diframe product",
+        "text": "The app for taxi owners, car rental agencies and bus companies.",
+        "need": "Driver payments, breakdowns and bookings were tracked in notebooks and on WhatsApp, with no overview and no reliable record.",
+        "built": "A web and mobile app that works offline: driver payments, breakdowns and deadlines, bookings and contracts, tickets, seat maps and parcels, plus an app for drivers and mechanics.",
+        "result": "Every vehicle, every payment and every departure tracked in one place, with a subscription paid by Mobile Money.",
+        "url": "https://fleet.diframe.software/en",
+        "divisions": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "web",
+        "name": "diframe.software",
+        "category": "Website and identity",
+        "client": "diframe product",
+        "text": "The site that brings the diframe products together, with its own visual identity.",
+        "need": "The diframe products needed one shared showcase, clear for busy business owners.",
+        "built": "A bilingual site with light and dark themes, an animated illustration, a dedicated identity, prices and a demo for each product.",
+        "result": "One place to discover Infini ERP, diframe Fleet and Immo, and start a demo in one click.",
+        "url": "https://diframe.software/en",
+        "divisions": [
+          5,
+          0
         ]
       },
       {
@@ -438,7 +484,8 @@
         "result": "",
         "divisions": [
           0
-        ]
+        ],
+        "url": ""
       },
       {
         "kind": "expat",
@@ -451,17 +498,19 @@
         "result": "",
         "divisions": [
           0
-        ]
+        ],
+        "url": ""
       }
     ],
     "page": {
       "title": "Systems built around how our clients work.",
-      "text": "A selection of projects, each built for a different client.",
-      "description": "A selection of Diframe projects: an online visa portal, HR management software and an expatriation management system.",
+      "text": "A selection of projects: for our clients, and our own products.",
+      "description": "A selection of Diframe projects: an online visa portal, Infini ERP, diframe Fleet, the diframe.software site, an HR management system and an expatriation management system.",
       "need": "The need",
       "built": "What we built",
       "result": "The result",
-      "related": "Related division"
+      "related": "Related division",
+      "visit": "See it live"
     }
   },
   "showcase": {

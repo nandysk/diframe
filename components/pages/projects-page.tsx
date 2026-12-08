@@ -1,3 +1,4 @@
+import { ArrowUpRightIcon } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import { Closing } from "@/components/home/closing";
 import { ProjectScene } from "@/components/projects/project-scenes";
@@ -5,6 +6,7 @@ import { GlassStage, order } from "@/components/site/motion";
 import { ParticleField } from "@/components/site/particle-field";
 import { PageHero } from "@/components/site/page-hero";
 import { Badge, badgeVariants } from "@/components/ui/badge";
+import { buttonVariants } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import type { Dictionary } from "@/content";
 import { cn } from "@/lib/utils";
@@ -66,6 +68,17 @@ export function ProjectsPage({ lang, dict }: { lang: Locale; dict: Dictionary })
                       </div>
                     ))}
                   </dl>
+                  {project.url && (
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener"
+                      className={cn(buttonVariants({ variant: "glass", size: "pillSm" }), "mt-6")}
+                    >
+                      {page.visit}
+                      <ArrowUpRightIcon aria-hidden="true" size={18} />
+                    </a>
+                  )}
                   <div className="mt-6">
                     <p className="text-[0.9375rem] font-semibold">{page.related}</p>
                     <ul className="mt-2 flex flex-wrap gap-2">
