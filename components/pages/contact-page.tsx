@@ -1,4 +1,4 @@
-import { ClockIcon, EnvelopeSimpleIcon } from "@phosphor-icons/react/dist/ssr";
+import { ClockIcon, EnvelopeSimpleIcon, WhatsappLogoIcon } from "@phosphor-icons/react/dist/ssr";
 import { Process } from "@/components/home/process";
 import { ContactForm } from "@/components/pages/contact-form";
 import { GlassStage, RevealText } from "@/components/site/motion";
@@ -31,6 +31,14 @@ export function ContactPage({ lang, dict }: { lang: Locale; dict: Dictionary }) 
                 <a href={`mailto:${contact.email}`} className="inline-flex min-h-11 items-center gap-2 underline underline-offset-4">
                   <EnvelopeSimpleIcon aria-hidden="true" size={20} className="shrink-0" />
                   {contact.email}
+                </a>
+              </p>
+            )}
+            {contact.whatsapp && (
+              <p className="hero-fade mt-1" style={delay(880)}>
+                <a href={`https://wa.me/${contact.whatsapp}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 underline underline-offset-4">
+                  <WhatsappLogoIcon aria-hidden="true" size={20} className="shrink-0" />
+                  {contact.whatsappLabel}
                 </a>
               </p>
             )}

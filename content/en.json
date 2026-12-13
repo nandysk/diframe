@@ -437,7 +437,7 @@
         "text": "The app for taxi owners, car rental agencies and bus companies.",
         "need": "Driver payments, breakdowns and bookings were tracked in notebooks and on WhatsApp, with no overview and no reliable record.",
         "built": "A web and mobile app that works offline: driver payments, breakdowns and deadlines, bookings and contracts, tickets, seat maps and parcels, plus an app for drivers and mechanics.",
-        "result": "Every vehicle, every payment and every departure tracked in one place, with a subscription paid by Mobile Money.",
+        "result": "Every vehicle, every payment and every departure tracked in one place, with a monthly or yearly subscription paid by Mobile Money or card.",
         "url": "https://fleet.diframe.software/en",
         "divisions": [
           0,
@@ -810,6 +810,8 @@
     "title": "Request a consultation",
     "text": "Tell us what you’re trying to solve. We’ll read it and reply with a clear next step.",
     "email": "contact@diframe.studio",
+    "whatsapp": "242069540178",
+    "whatsappLabel": "WhatsApp: +242 06 954 0178",
     "description": "Request a consultation with Diframe. Tell us what you need, and we reply within 1 business day.",
     "form": {
       "name": "Your name",

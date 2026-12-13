@@ -437,7 +437,7 @@
         "text": "L’application des propriétaires de taxis, des agences de location et des compagnies de bus.",
         "need": "Versements, pannes et réservations se suivaient dans des cahiers et sur WhatsApp, sans vue d’ensemble ni trace fiable.",
         "built": "Une application web et mobile qui fonctionne hors ligne : versements des chauffeurs, pannes et échéances, réservations et contrats, billets, plan des places et colis, avec une application pour les chauffeurs et les mécaniciens.",
-        "result": "Chaque véhicule, chaque versement et chaque départ suivis au même endroit, avec un abonnement payé par Mobile Money.",
+        "result": "Chaque véhicule, chaque versement et chaque départ suivis au même endroit, avec un abonnement mensuel ou annuel payé par Mobile Money ou carte.",
         "url": "https://fleet.diframe.software",
         "divisions": [
           0,
@@ -810,6 +810,8 @@
     "title": "Demander une consultation",
     "text": "Dites-nous ce que vous cherchez à résoudre. Nous lisons votre demande et vous répondons avec une prochaine étape claire.",
     "email": "contact@diframe.studio",
+    "whatsapp": "242069540178",
+    "whatsappLabel": "WhatsApp : +242 06 954 0178",
     "description": "Demandez une consultation à Diframe. Parlez-nous de votre besoin : nous répondons sous 1 jour ouvré.",
     "form": {
       "name": "Votre nom",

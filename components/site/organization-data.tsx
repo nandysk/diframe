@@ -18,9 +18,10 @@ export function OrganizationData({ lang, dict }: { lang: Locale; dict: Dictionar
         description: dict.meta.description,
         foundingDate: dict.company.sinceValue,
         email: dict.contact.email || undefined,
+        telephone: dict.contact.whatsapp ? `+${dict.contact.whatsapp}` : undefined,
         knowsAbout: dict.divisions.items.map((division) => division.name),
         contactPoint: dict.contact.email
-          ? { "@type": "ContactPoint", contactType: "sales", email: dict.contact.email, availableLanguage: ["English", "French"] }
+          ? { "@type": "ContactPoint", contactType: "sales", email: dict.contact.email, telephone: dict.contact.whatsapp ? `+${dict.contact.whatsapp}` : undefined, availableLanguage: ["English", "French"] }
           : undefined,
       },
       {
