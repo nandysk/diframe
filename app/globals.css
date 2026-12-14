@@ -511,6 +511,105 @@
     transform: scaleX(1);
   }
 
+  /* About manifesto (home): key words in the signal gradient, a tag for each, a faint globe. */
+  .about-statement {
+    font-size: clamp(2rem, 4.6vw, 4.25rem);
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    font-weight: 500;
+  }
+
+  .about-key {
+    transition: color 400ms var(--ease-signal), opacity 240ms linear;
+  }
+
+  .about-key[data-lit],
+  :root:not([data-motion]) .about-key {
+    background: var(--signal);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-content: center;
+  }
+
+  @media (min-width: 1024px) {
+    .about-tags {
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .about-tag:nth-child(2) { margin-left: 28px; }
+    .about-tag:nth-child(3) { margin-left: 8px; }
+    .about-tag:nth-child(4) { margin-left: 40px; }
+  }
+
+  .about-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px 12px 12px;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: opacity 600ms var(--ease-signal), transform 700ms var(--ease-signal);
+  }
+
+  [data-motion] .about-tag {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
+  }
+
+  [data-motion] .about-manifesto:has([data-key="0"][data-lit]) .about-tag[data-key="0"],
+  [data-motion] .about-manifesto:has([data-key="1"][data-lit]) .about-tag[data-key="1"],
+  [data-motion] .about-manifesto:has([data-key="2"][data-lit]) .about-tag[data-key="2"],
+  [data-motion] .about-manifesto:has([data-key="3"][data-lit]) .about-tag[data-key="3"] {
+    opacity: 1;
+    transform: none;
+  }
+
+  .about-tag-check {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: #fff;
+    background: var(--hue);
+    box-shadow: 0 0 16px color-mix(in oklab, var(--hue), transparent 40%);
+  }
+
+  .about-globe {
+    position: absolute;
+    right: -8%;
+    top: 50%;
+    z-index: -1;
+    width: min(70vw, 820px);
+    translate: 0 -50%;
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  .about-globe circle,
+  .about-globe ellipse {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 0.6;
+  }
+
+  .about-globe .about-globe-dot {
+    fill: var(--d3);
+    stroke: none;
+    opacity: 0.6;
+  }
+
   /* Showcase: one glass card per website, a large numeral, the client's color, two pages. */
   .showcase-card {
     position: relative;

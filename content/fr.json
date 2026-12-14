@@ -33,7 +33,9 @@
     "label": "À propos de Diframe",
     "statement": "Vous apportez l’objectif. Nous le planifions clairement, le réalisons avec soin et restons à vos côtés bien après la mise en ligne.",
     "text": "Vous recevez un plan clair, suivez l’avancement à chaque étape et gardez le même interlocuteur, du premier appel au support qui suit.",
-    "link": "En savoir plus sur nous"
+    "link": "En savoir plus sur nous",
+    "keys": ["objectif", "planifions", "réalisons", "restons"],
+    "tags": ["Votre objectif d’abord", "Un plan clair", "Livré par étapes", "Support après la mise en ligne"]
   },
   "proof": {
     "title": "La confiance d’organisations de tous secteurs depuis 2021.",

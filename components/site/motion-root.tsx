@@ -104,6 +104,8 @@ export function MotionRoot() {
         words.forEach((word, index) => {
           // Unlit words stay at 45% so they keep at least 3:1 contrast in both themes.
           word.style.opacity = String(0.45 + 0.55 * clamp(lit - index));
+          // Fully lit words are marked, so a block can react to them (the About manifesto).
+          word.toggleAttribute("data-lit", lit - index >= 0.85);
         });
       }
       for (const { el, steps } of bars) {

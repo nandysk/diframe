@@ -33,7 +33,9 @@
     "label": "About Diframe",
     "statement": "You bring the goal. We plan it clearly, build it carefully and stay with you long after it goes live.",
     "text": "You get a plan you can understand, see progress at every stage and keep the same contact from the first call to the support that follows.",
-    "link": "Learn more about us"
+    "link": "Learn more about us",
+    "keys": ["goal", "plan", "build", "stay"],
+    "tags": ["Your goal first", "A clear plan", "Delivered in stages", "Support after launch"]
   },
   "proof": {
     "title": "Trusted by organizations across sectors since 2021.",
