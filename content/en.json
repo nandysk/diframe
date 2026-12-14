@@ -528,35 +528,11 @@
         "project": "cite"
       },
       {
-        "image": "/showcase/cite-des-grands-lacs-activities.webp",
-        "alt": "Activities section with cards for jet ski, boat tour and safari game viewer, each with a photo and a short description.",
-        "placeholder": "Activities",
-        "type": "interfaces",
-        "caption": "Website for La Cité des Grands Lacs: activities to book in advance",
-        "project": "cite"
-      },
-      {
         "image": "/showcase/cite-des-grands-lacs-rooms.webp",
         "alt": "Accommodation section on an orange background, with the Standard room shown as a photo card and a button to see the room.",
         "placeholder": "Accommodation",
         "type": "interfaces",
         "caption": "Website for La Cité des Grands Lacs: rooms and bungalows",
-        "project": "cite"
-      },
-      {
-        "image": "/showcase/cite-des-grands-lacs-story.webp",
-        "alt": "Story section with an aerial photo of the lodge beside the lake, and the text “Une destination née entre lacs, savanes et forêts”.",
-        "placeholder": "Our story",
-        "type": "interfaces",
-        "caption": "Website for La Cité des Grands Lacs: the destination’s story",
-        "project": "cite"
-      },
-      {
-        "image": "/showcase/cite-des-grands-lacs-experiences.webp",
-        "alt": "Section “Le lac ne se visite pas d’une seule façon”, with large photo cards for staying in Yanga, water activities and wildlife.",
-        "placeholder": "Things to do",
-        "type": "interfaces",
-        "caption": "Website for La Cité des Grands Lacs: ways to visit the lake",
         "project": "cite"
       },
       {
@@ -576,35 +552,11 @@
         "project": "infinitech"
       },
       {
-        "image": "/showcase/infinierp-features.webp",
-        "alt": "Features section “Simple, complet et adapté à votre métier”, with six cards: data kept on your computer, one application, 21 ready-made business packs, your own branding, cash and Mobile Money payments, and offline use.",
-        "placeholder": "Features",
-        "type": "interfaces",
-        "caption": "InfiniErp: features",
-        "project": "infinitech"
-      },
-      {
-        "image": "/showcase/infinierp-solutions.webp",
-        "alt": "Solutions section with large cards for the Invoicing and Accounting modules, a printed receipt and a phone showing a Mobile Money payment.",
-        "placeholder": "Solutions",
-        "type": "interfaces",
-        "caption": "InfiniErp: invoicing and accounting modules",
-        "project": "infinitech"
-      },
-      {
         "image": "/showcase/infinierp-in-action.webp",
         "alt": "Section “Voyez comment se passe une journée”, with three steps on the left and the point-of-sale screen of the software on the right.",
         "placeholder": "In action",
         "type": "interfaces",
         "caption": "InfiniErp: a working day in the software",
-        "project": "infinitech"
-      },
-      {
-        "image": "/showcase/infinierp-modules.webp",
-        "alt": "Section “48 modules qui vont ensemble”, with module icons arranged in two circles around the InfiniErp logo.",
-        "placeholder": "Modules",
-        "type": "interfaces",
-        "caption": "InfiniErp: the 48 modules",
         "project": "infinitech"
       },
       {
@@ -624,30 +576,6 @@
         "project": "fleet"
       },
       {
-        "image": "/showcase/diframe-fleet-app-bus.webp",
-        "alt": "A bus company’s dashboard: today’s sales, tickets, parcels, seat occupancy and today’s departures with their boarding status.",
-        "placeholder": "Bus dashboard",
-        "type": "interfaces",
-        "caption": "diframe Fleet: a bus company’s dashboard",
-        "project": "fleet"
-      },
-      {
-        "image": "/showcase/diframe-fleet-bus.webp",
-        "alt": "The website section for bus companies, with the feature list and two phones showing the dashboard and the seat map.",
-        "placeholder": "Bus companies",
-        "type": "interfaces",
-        "caption": "diframe Fleet: the bus companies page",
-        "project": "fleet"
-      },
-      {
-        "image": "/showcase/diframe-fleet-pricing.webp",
-        "alt": "The pricing section with three plans, Starter, Pro and Premium, from 5,000 to 35,000 XAF a month.",
-        "placeholder": "Pricing",
-        "type": "interfaces",
-        "caption": "diframe Fleet: pricing",
-        "project": "fleet"
-      },
-      {
         "image": "/showcase/diframe-software-home.webp",
         "alt": "diframe.software home page in dark mode, with the headline “Know where every franc goes. Even offline.” and an animated blue illustration.",
         "placeholder": "diframe.software home",
@@ -661,22 +589,6 @@
         "placeholder": "The products",
         "type": "interfaces",
         "caption": "diframe.software: the products",
-        "project": "software"
-      },
-      {
-        "image": "/showcase/diframe-software-platform.webp",
-        "alt": "The “One account. Your whole business.” section, with four benefits and a diagram linking the diframe account to the products.",
-        "placeholder": "Platform",
-        "type": "interfaces",
-        "caption": "diframe.software: one account for every product",
-        "project": "software"
-      },
-      {
-        "image": "/showcase/diframe-software-why.webp",
-        "alt": "The “Built for power cuts, Mobile Money and WhatsApp” section, with cards about payment, offline use and support.",
-        "placeholder": "Why diframe",
-        "type": "interfaces",
-        "caption": "diframe.software: why diframe",
         "project": "software"
       }
     ],
@@ -692,6 +604,7 @@
         "graphics": "Graphics",
         "brand": "Brand and documents"
       },
+      "visit": "Visit the site",
       "open": "View",
       "close": "Close",
       "previous": "Previous",

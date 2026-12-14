@@ -1,13 +1,13 @@
 "use client";
 
-import { CaretLeftIcon, CaretRightIcon, XIcon } from "@phosphor-icons/react";
+import { ArrowUpRightIcon, CaretLeftIcon, CaretRightIcon, XIcon } from "@phosphor-icons/react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
 import { Suspense, useRef, useState, type ReactNode } from "react";
 import { Dialog, DialogClose, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { badgeVariants } from "@/components/ui/badge";
-import { BrowserFrame, DeviceStage } from "@/components/showcase/device-frames";
+import { BrowserFrame } from "@/components/showcase/device-frames";
 import type { Dictionary } from "@/content";
 import { groupShowcase, pageOrder } from "@/lib/showcase";
 import { cn } from "@/lib/utils";
@@ -56,7 +56,7 @@ function Gallery({ showcase, type }: { showcase: Showcase; type: string | null }
         </nav>
       )}
 
-      <div className={cn("space-y-20 md:space-y-28", filters.length > 1 && "mt-8")}>
+      <div className={cn("grid gap-6 md:gap-8", filters.length > 1 && "mt-8")}>
         {groups.map(({ project, cover, rest }) => {
           const details = projects[project as keyof typeof projects];
           // Each frame opens the full-size screenshot in the viewer.
@@ -75,54 +75,49 @@ function Gallery({ showcase, type }: { showcase: Showcase; type: string | null }
               children
             );
 
+          const second = rest[0];
+          const number = String(groups.findIndex((g) => g.project === project) + 1).padStart(2, "0");
+          const flip = groups.findIndex((g) => g.project === project) % 2 === 1;
+
           return (
-            <section key={project} aria-labelledby={`project-${project}`} className="duration-500 animate-in fade-in-0">
-              <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-10 gap-y-2 md:mb-8">
-                <h2 id={`project-${project}`} className="flex items-center gap-3 text-[clamp(1.5rem,2.4vw,2rem)] font-medium leading-[1.15] tracking-[-0.025em]">
+            <section
+              key={project}
+              aria-labelledby={`project-${project}`}
+              className="liquid showcase-card duration-500 animate-in fade-in-0"
+              style={{ "--hue": details?.tint ?? "var(--d3)" } as React.CSSProperties}
+            >
+              <span aria-hidden="true" className={cn("showcase-numeral", flip && "lg:left-auto lg:right-[0.02em]")}>{number}</span>
+              <div aria-hidden="true" className="showcase-glow" />
+              <div className={cn("showcase-copy", flip && "lg:order-last")}>
+                <h2 id={`project-${project}`} className="flex items-center gap-4 text-[clamp(1.75rem,3vw,2.75rem)] font-medium leading-[1.08] tracking-[-0.03em]">
                   {details?.logo && (
-                    <Image src={details.logo} alt="" width={40} height={40} unoptimized className="size-10 shrink-0 rounded-[10px]" />
+                    <Image src={details.logo} alt="" width={56} height={56} unoptimized className="size-12 shrink-0 rounded-[14px] md:size-14" />
                   )}
                   {details?.name}
                 </h2>
-                <p className="max-w-[52ch] text-muted-foreground">{details?.text}</p>
+                <p className="mt-5 max-w-[46ch] text-[1.0625rem] leading-relaxed text-muted-foreground">{details?.text}</p>
+                {details?.site && (
+                  <a href={`https://${details.site}`} target="_blank" rel="noopener noreferrer" className="action-link mt-7">
+                    <span>{page.visit}</span>
+                    <span aria-hidden="true" className="action-link-icon"><ArrowUpRightIcon size={16} weight="bold" /></span>
+                  </a>
+                )}
               </div>
 
-              {cover && (
-                <DeviceStage
-                  tint={details?.tint ?? "transparent"}
-                  browser={opens(
-                    cover,
-                    <BrowserFrame
-                      site={details?.site ?? ""}
-                      src={cover.image}
-                      alt=""
-                      sizes="(min-width: 1280px) 960px, 80vw"
-                    />,
-                  )}
-                />
-              )}
-
-              {rest.length > 0 && (
-                <ul className="mt-4 grid gap-4 sm:grid-cols-2 md:mt-6 md:gap-6">
-                  {rest.map((item) => (
-                    <li key={item.placeholder}>
-                      <DeviceStage
-                        tint={details?.tint ?? "transparent"}
-                        browser={opens(
-                          item,
-                          <BrowserFrame
-                            site={details?.site ?? ""}
-                            src={item.image}
-                            alt=""
-                            sizes="(min-width: 1280px) 600px, (min-width: 640px) 46vw, 92vw"
-                          />,
-                        )}
-                      />
-                      <p className="mt-3 text-[0.9375rem] text-muted-foreground">{item.placeholder}</p>
-                    </li>
-                  ))}
-                </ul>
-              )}
+              <div className={cn("showcase-shots", second && "has-second")}>
+                {cover && opens(
+                  cover,
+                  <BrowserFrame site={details?.site ?? ""} src={cover.image} alt="" sizes="(min-width: 1280px) 720px, 90vw" />,
+                )}
+                {second && (
+                  <div className="showcase-second">
+                    {opens(
+                      second,
+                      <BrowserFrame site={details?.site ?? ""} src={second.image} alt="" sizes="(min-width: 1280px) 380px, 50vw" />,
+                    )}
+                  </div>
+                )}
+              </div>
             </section>
           );
         })}

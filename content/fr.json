@@ -528,35 +528,11 @@
         "project": "cite"
       },
       {
-        "image": "/showcase/cite-des-grands-lacs-activities.webp",
-        "alt": "Section des activités avec des cartes pour le jet-ski, le tour en bateau et le safari, chacune avec une photo et une courte description.",
-        "placeholder": "Activités",
-        "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : activités à réserver à l’avance",
-        "project": "cite"
-      },
-      {
         "image": "/showcase/cite-des-grands-lacs-rooms.webp",
         "alt": "Section des hébergements sur fond orange, avec la chambre Standard présentée en carte photo et un bouton pour la découvrir.",
         "placeholder": "Hébergements",
         "type": "interfaces",
         "caption": "Site de La Cité des Grands Lacs : chambres et bungalows",
-        "project": "cite"
-      },
-      {
-        "image": "/showcase/cite-des-grands-lacs-story.webp",
-        "alt": "Section histoire avec une photo aérienne du lodge au bord du lac, et le texte « Une destination née entre lacs, savanes et forêts ».",
-        "placeholder": "Notre histoire",
-        "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : l’histoire de la destination",
-        "project": "cite"
-      },
-      {
-        "image": "/showcase/cite-des-grands-lacs-experiences.webp",
-        "alt": "Section « Le lac ne se visite pas d’une seule façon », avec de grandes cartes photo pour séjourner à Yanga, les activités nautiques et la faune.",
-        "placeholder": "Expériences",
-        "type": "interfaces",
-        "caption": "Site de La Cité des Grands Lacs : les façons de découvrir le lac",
         "project": "cite"
       },
       {
@@ -576,35 +552,11 @@
         "project": "infinitech"
       },
       {
-        "image": "/showcase/infinierp-features.webp",
-        "alt": "Section des fonctionnalités « Simple, complet et adapté à votre métier », avec six cartes : données sur votre ordinateur, une seule application, 21 packs métiers prêts, votre image, paiement en espèces et Mobile Money, et utilisation sans internet.",
-        "placeholder": "Fonctionnalités",
-        "type": "interfaces",
-        "caption": "InfiniErp : fonctionnalités",
-        "project": "infinitech"
-      },
-      {
-        "image": "/showcase/infinierp-solutions.webp",
-        "alt": "Section des solutions avec de grandes cartes pour les modules Facturation et Comptabilité, un ticket imprimé et un téléphone affichant un paiement Mobile Money.",
-        "placeholder": "Solutions",
-        "type": "interfaces",
-        "caption": "InfiniErp : modules de facturation et de comptabilité",
-        "project": "infinitech"
-      },
-      {
         "image": "/showcase/infinierp-in-action.webp",
         "alt": "Section « Voyez comment se passe une journée », avec trois étapes à gauche et l’écran de caisse du logiciel à droite.",
         "placeholder": "En action",
         "type": "interfaces",
         "caption": "InfiniErp : une journée dans le logiciel",
-        "project": "infinitech"
-      },
-      {
-        "image": "/showcase/infinierp-modules.webp",
-        "alt": "Section « 48 modules qui vont ensemble », avec les icônes des modules disposées en deux cercles autour du logo InfiniErp.",
-        "placeholder": "Modules",
-        "type": "interfaces",
-        "caption": "InfiniErp : les 48 modules",
         "project": "infinitech"
       },
       {
@@ -624,30 +576,6 @@
         "project": "fleet"
       },
       {
-        "image": "/showcase/diframe-fleet-app-bus.webp",
-        "alt": "Tableau de bord d’une compagnie de bus : ventes du jour, billets, colis, taux de remplissage et liste des départs du jour avec leur état d’embarquement.",
-        "placeholder": "Tableau de bord bus",
-        "type": "interfaces",
-        "caption": "diframe Fleet : tableau de bord d’une compagnie de bus",
-        "project": "fleet"
-      },
-      {
-        "image": "/showcase/diframe-fleet-bus.webp",
-        "alt": "Section du site pour les compagnies de bus, avec la liste des fonctions et deux téléphones montrant le tableau de bord et le plan des places.",
-        "placeholder": "Compagnies de bus",
-        "type": "interfaces",
-        "caption": "diframe Fleet : la page des compagnies de bus",
-        "project": "fleet"
-      },
-      {
-        "image": "/showcase/diframe-fleet-pricing.webp",
-        "alt": "Section des tarifs avec trois formules, Starter, Pro et Premium, de 5 000 à 35 000 XAF par mois.",
-        "placeholder": "Tarifs",
-        "type": "interfaces",
-        "caption": "diframe Fleet : les tarifs",
-        "project": "fleet"
-      },
-      {
         "image": "/showcase/diframe-software-home.webp",
         "alt": "Page d’accueil de diframe.software en thème sombre, avec le titre « Sachez où part chaque franc. Même sans réseau. » et une illustration animée en bleu.",
         "placeholder": "Accueil de diframe.software",
@@ -661,22 +589,6 @@
         "placeholder": "Les logiciels",
         "type": "interfaces",
         "caption": "diframe.software : la présentation des logiciels",
-        "project": "software"
-      },
-      {
-        "image": "/showcase/diframe-software-platform.webp",
-        "alt": "Section « Un compte. Toute votre entreprise. », avec quatre avantages et un schéma reliant le compte diframe aux logiciels.",
-        "placeholder": "Plateforme",
-        "type": "interfaces",
-        "caption": "diframe.software : un compte pour tous les logiciels",
-        "project": "software"
-      },
-      {
-        "image": "/showcase/diframe-software-why.webp",
-        "alt": "Section « Fait pour les coupures, le Mobile Money et WhatsApp », avec des cartes sur le paiement, le hors ligne et l’assistance.",
-        "placeholder": "Pourquoi diframe",
-        "type": "interfaces",
-        "caption": "diframe.software : pourquoi diframe",
         "project": "software"
       }
     ],
@@ -692,6 +604,7 @@
         "graphics": "Visuels",
         "brand": "Marque et documents"
       },
+      "visit": "Voir le site",
       "open": "Voir",
       "close": "Fermer",
       "previous": "Précédent",
