@@ -102,7 +102,8 @@
         "text": "Graphic design, brand identity and online document archiving."
       }
     ],
-    "explore": "Explore this division"
+    "explore": "Explore this division",
+    "hint": "Choose an area of expertise"
   },
   "solutions": {
     "overview": {
@@ -415,6 +416,7 @@
     "items": [
       {
         "kind": "erp",
+        "imageAlt": "Infini ERP’s point-of-sale screen: products, the current ticket and payment in cash, Mobile Money or card.",
         "name": "Infini ERP",
         "category": "Management software",
         "client": "Infinitech Congo",
@@ -431,6 +433,7 @@
       },
       {
         "kind": "fleet",
+        "imageAlt": "diframe Fleet on a computer and two phones: dashboard, monthly profit and driver payments.",
         "name": "diframe Fleet",
         "category": "SaaS application",
         "client": "diframe product",
@@ -447,6 +450,7 @@
       },
       {
         "kind": "web",
+        "imageAlt": "The diframe.software home page, which presents diframe’s software.",
         "name": "diframe.software",
         "category": "Website and identity",
         "client": "diframe product",

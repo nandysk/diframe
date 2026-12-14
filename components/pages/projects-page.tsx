@@ -2,7 +2,6 @@ import { ArrowUpRightIcon } from "@phosphor-icons/react/dist/ssr";
 import Image from "next/image";
 import Link from "next/link";
 import { Closing } from "@/components/home/closing";
-import { ProjectScene } from "@/components/projects/project-scenes";
 import { GlassStage, order } from "@/components/site/motion";
 import { ParticleField } from "@/components/site/particle-field";
 import { PageHero } from "@/components/site/page-hero";
@@ -12,6 +11,26 @@ import { Card } from "@/components/ui/card";
 import type { Dictionary } from "@/content";
 import { cn } from "@/lib/utils";
 import { divisionPath, type Locale } from "@/lib/i18n/routes";
+
+// Real pictures of each product, taken from its own landing page.
+const VISUALS: Record<string, { src: string; width: number; height: number; framed: boolean }> = {
+  erp: { src: "/projects/infini-erp-app.webp", width: 1110, height: 800, framed: false },
+  fleet: { src: "/projects/diframe-fleet-app.webp", width: 1800, height: 1176, framed: false },
+  web: { src: "/projects/diframe-software-site.webp", width: 1600, height: 1000, framed: true },
+};
+
+function ProjectVisual({ kind, alt }: { kind: string; alt: string }) {
+  const v = VISUALS[kind];
+  if (!v) return null;
+  const image = <Image src={v.src} alt={alt} width={v.width} height={v.height} sizes="(min-width: 1024px) 560px, 100vw" className="h-auto w-full" />;
+  if (!v.framed) return <div className="project-visual">{image}</div>;
+  return (
+    <div className="project-visual project-browser">
+      <div className="project-browser-bar" aria-hidden="true"><span /><span /><span /></div>
+      {image}
+    </div>
+  );
+}
 
 export function ProjectsPage({ lang, dict }: { lang: Locale; dict: Dictionary }) {
   const { projects, divisions } = dict;
@@ -42,7 +61,7 @@ export function ProjectsPage({ lang, dict }: { lang: Locale; dict: Dictionary })
                 className="scroll-mt-28 gap-8 rounded-[32px] p-6 text-base md:rounded-[40px] md:p-10 lg:grid lg:grid-cols-2 lg:items-center lg:gap-16 lg:p-14"
               >
                 <div className={index % 2 ? "lg:order-last" : ""}>
-                  <ProjectScene kind={project.kind} />
+                  <ProjectVisual kind={project.kind} alt={project.imageAlt} />
                 </div>
                 <div>
                   <div className="flex flex-wrap gap-2">
